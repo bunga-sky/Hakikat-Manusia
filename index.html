@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hakikat Manusia: Perspektif Islam & Sains</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🕍</text></svg>">
+</head>
+
+
+<body>
+    <header>
+        <nav class="containers">
+            <div class="logo">
+                <div>Hakikat Manusia</div>
+            </div>
+
+            <div class="menu-container">
+                <input type="checkbox" class="check" id="check" />
+                <label for="check" class="hamburger-button">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                    <div class="line3"></div>
+                </label>
+
+                <ul class="nav-links" id="nav-menu">
+                    <li><a href="#" onclick="showSection('beranda')">Beranda</a></li>
+                    <li><a href="#" onclick="showSection('perspektif-islam')">Perspektif Islam</a></li>
+                    <li><a href="#" onclick="showSection('perspektif-sains')">Perspektif Sains</a></li>
+                    <li><a href="#" onclick="showSection('integrasi')">Integrasi</a></li>
+                    <li><a href="#" onclick="showSection('refleksi')">Refleksi</a></li>
+                    <li><a href="#" onclick="showSection('kuis')">Kuis</a></li>
+                    <li><a href="#" onclick="showSection('anggota')">Anggota Kelompok</a></li>
+                    <li>
+                        <a href="#" onclick="showSection('semua-nilai')" id="nilai-link" style="display: none;">
+                            Semua Nilai
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+
+    <section class="hero">
+        <div class="container">
+            <h1>Menggali Hakikat Manusia</h1>
+            <p>Integrasi Pandangan Islam, Ilmu Pengetahuan, dan Nilai-Nilai Kemanusiaan dalam Membentuk Insan yang
+                Berakhlak Mulia</p>
+            <button class="btn" onclick="showSection('beranda')">Mulai Eksplorasi</button>
+        </div>
+    </section>
+
+    <section class="main">
+        <div class="main-content container">
+            <div id="beranda" class="section active">
+                <h2>Selamat Datang dalam Eksplorasi Hakikat Manusia</h2>
+
+                <div class="content-grid">
+                    <div class="card">
+                        <h3>🔍 Dimensi Penelitian</h3>
+                        <p>Penelitian ini mengeksplorasi hakikat manusia dari berbagai dimensi: jasmani-rohani, fitrah
+                            manusia, fungsi sebagai khalifah, dan tujuan penciptaan.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>📖 Perspektif Islam</h3>
+                        <p>Berdasarkan Al-Qur'an dan Hadis, khususnya QS. 17:85, QS. 30:30, dan QS. 51:56 yang membahas
+                            tentang ruh, fitrah, dan tujuan penciptaan manusia.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>🔬 Perspektif Sains</h3>
+                        <p>Mengintegrasikan penemuan sains modern tentang penciptaan manusia, reproduksi, neurologi, dan
+                            psikologi dalam memahami hakikat manusia.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>🌍 Relevansi Sosial</h3>
+                        <p>Bagaimana pemahaman hakikat manusia membentuk sikap mahasiswa sebagai khalifah di bumi dan
+                            insan
+                            berakhlak mulia.</p>
+                    </div>
+                </div>
+
+                <div class="integration-box">
+                    <h3>Tujuan Pembelajaran</h3>
+                    <p>Melalui website ini, mahasiswa akan mampu memahami konsep hakikat manusia secara holistik,
+                        mengintegrasikan nilai-nilai Islam dengan temuan sains modern, serta menginternalisasi
+                        nilai-nilai
+                        kemanusiaan dalam kehidupan sehari-hari sebagai calon intelektual muslim.</p>
+                </div>
+            </div>
+
+            <div id="perspektif-islam" class="section">
+                <h2>Hakikat Manusia dalam Perspektif Islam</h2>
+
+                <div class="verse-card">
+                    <div class="verse-text">
+                        "وَيَسْأَلُونَكَ عَنِ الرُّوحِ ۖ قُلِ الرُّوحُ مِنْ أَمْرِ رَبِّي وَمَا أُوتِيتُمْ مِنَ
+                        الْعِلْمِ
+                        إِلَّا قَلِيلًا"
+                    </div>
+                    <div class="verse-reference">QS. Al-Isra: 85</div>
+                    <p><em>"Dan mereka bertanya kepadamu tentang roh. Katakanlah: Roh itu termasuk urusan Tuhanku, dan
+                            tidaklah kamu diberi pengetahuan melainkan sedikit."</em></p>
+                </div>
+
+                <div class="content-grid">
+                    <div class="card">
+                        <h3>🕊️ Dimensi Ruh</h3>
+                        <p>Manusia memiliki dimensi spiritual yang bersumber dari Allah SWT. Ruh adalah rahasia
+                            kehidupan
+                            yang tidak dapat sepenuhnya dipahami oleh akal manusia, namun memberikan makna mendalam pada
+                            eksistensi manusia.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>🌱 Fitrah Manusia</h3>
+                        <div class="verse-card">
+                            <div class="verse-text">"فِطْرَتَ اللَّهِ الَّتِي فَطَرَ النَّاسَ عَلَيْهَا"</div>
+                            <div class="verse-reference">QS. Ar-Rum: 30</div>
+                        </div>
+                        <p>Fitrah adalah sifat dasar manusia yang cenderung kepada kebaikan dan mengenal Tuhannya.
+                            Setiap
+                            manusia lahir dalam keadaan fitrah yang suci.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>🎯 Tujuan Penciptaan</h3>
+                        <div class="verse-card">
+                            <div class="verse-text">"وَمَا خَلَقْتُ الْجِنَّ وَالْإِنْسَ إِلَّا لِيَعْبُدُونِ"</div>
+                            <div class="verse-reference">QS. Az-Zariyat: 56</div>
+                        </div>
+                        <p>Tujuan utama penciptaan manusia adalah untuk beribadah kepada Allah, yang mencakup seluruh
+                            aspek
+                            kehidupan dalam menjalankan peran sebagai khalifah di bumi.</p>
+                    </div>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <h3>Fase Penciptaan Adam AS</h3>
+                        <p>Allah menciptakan Adam dari tanah liat, kemudian meniupkan ruh-Nya, menjadikan manusia
+                            sebagai
+                            makhluk yang unik dengan potensi spiritual dan material.</p>
+                    </div>
+
+                    <div class="timeline-item">
+                        <h3>Manusia sebagai Khalifah</h3>
+                        <p>Manusia diberi amanah untuk menjadi khalifah (pemimpin) di bumi, mengelola alam semesta
+                            dengan
+                            bijaksana sesuai petunjuk Allah.</p>
+                    </div>
+
+                    <div class="timeline-item">
+                        <h3>Keseimbangan Jasmani-Rohani</h3>
+                        <p>Islam mengajarkan pentingnya keseimbangan antara kebutuhan jasmani dan rohani dalam menjalani
+                            kehidupan yang bermakna.</p>
+                    </div>
+                </div>
+            </div>
+
+
+            <div id="perspektif-sains" class="section">
+                <h2>Hakikat Manusia dalam Perspektif Sains Modern</h2>
+
+                <div class="content-grid">
+                    <div class="card">
+                        <h3>🧬 Genetika dan DNA</h3>
+                        <p>Sains modern mengungkap bahwa manusia memiliki sekitar 3 miliar pasangan basa dalam DNA yang
+                            mengkode seluruh informasi genetik. Keunikan setiap individu tercermin dalam variasi genetik
+                            yang luar biasa kompleks.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>🧠 Neurologi dan Kesadaran</h3>
+                        <p>Otak manusia dengan 100 miliar neuron menciptakan kesadaran, emosi, dan kemampuan berpikir
+                            abstrak. Penelitian neurosains menunjukkan kompleksitas luar biasa dari sistem saraf
+                            manusia.
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <h3>👶 Embriologi</h3>
+                        <p>Perkembangan embrio manusia menunjukkan proses penciptaan yang sangat terorganisir, dari
+                            zigot
+                            hingga bayi yang sempurna dalam 9 bulan kehamilan.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>🔬 Biologi Molekuler</h3>
+                        <p>Pada level molekuler, kehidupan manusia bergantung pada miliaran reaksi biokimia yang terjadi
+                            setiap detik dengan presisi yang luar biasa.</p>
+                    </div>
+                </div>
+
+                <div class="integration-box">
+                    <h3>Keajaiban Penciptaan Manusia Menurut Sains</h3>
+                    <p>Penelitian ilmiah modern semakin mengungkap kompleksitas dan keajaiban penciptaan manusia. Dari
+                        struktur DNA yang menyimpan informasi genetik, hingga fungsi otak yang mampu menghasilkan
+                        kesadaran
+                        dan kreativitas, semuanya menunjukkan desain yang sangat presisi dan terorganisir.</p>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <h3>Fertilisasi</h3>
+                        <p>Pertemuan sel telur dan sperma menciptakan zigot dengan kombinasi genetik unik yang akan
+                            menentukan karakteristik individu.</p>
+                    </div>
+
+                    <div class="timeline-item">
+                        <h3>Perkembangan Embrio</h3>
+                        <p>Proses diferensiasi sel yang menghasilkan berbagai organ dan sistem tubuh manusia dengan
+                            koordinasi yang sempurna.</p>
+                    </div>
+
+                    <div class="timeline-item">
+                        <h3>Perkembangan Otak</h3>
+                        <p>Pembentukan jaringan saraf yang kompleks yang akan menjadi pusat kesadaran, pembelajaran, dan
+                            kepribadian manusia.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="integrasi" class="section">
+                <h2>Integrasi Perspektif Islam dan Sains</h2>
+
+                <div class="integration-box">
+                    <h3>🔗 Titik Temu Islam dan Sains</h3>
+                    <p>Islam dan sains modern menunjukkan keharmonisan dalam memahami hakikat manusia. Sementara sains
+                        mengungkap "bagaimana" manusia diciptakan, Islam memberikan pemahaman "mengapa" dan "untuk apa"
+                        manusia diciptakan.</p>
+                </div>
+
+                <div class="content-grid">
+                    <div class="card">
+                        <h3>🌟 Keunikan Penciptaan</h3>
+                        <p><strong>Islam:</strong> Manusia diciptakan sebagai "ashraf al-makhluqat" (sebaik-baik
+                            ciptaan)
+                        </p>
+                        <p><strong>Sains:</strong> Manusia memiliki DNA unik, kemampuan kognitif tertinggi, dan
+                            kesadaran
+                            diri</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>🎯 Tujuan Hidup</h3>
+                        <p><strong>Islam:</strong> Manusia diciptakan untuk beribadah dan menjadi khalifah</p>
+                        <p><strong>Sains:</strong> Manusia memiliki kemampuan adaptasi, kreativitas, dan tanggung jawab
+                            terhadap lingkungan</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>⚖️ Keseimbangan</h3>
+                        <p><strong>Islam:</strong> Keseimbangan jasmani-rohani, dunia-akhirat</p>
+                        <p><strong>Sains:</strong> Homeostasis biologis, keseimbangan ekosistem, kesehatan mental-fisik
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <h3>🔄 Perkembangan</h3>
+                        <p><strong>Islam:</strong> Manusia berkembang melalui tarbiyah (pendidikan) dan tazkiyah
+                            (penyucian
+                            jiwa)</p>
+                        <p><strong>Sains:</strong> Neuroplastisitas, pembelajaran, dan adaptasi perilaku</p>
+                    </div>
+                </div>
+
+                <div class="verse-card">
+                    <h3>Contoh Integrasi: Tahapan Penciptaan Manusia</h3>
+                    <p><strong>Al-Qur'an (QS. Al-Mu'minun: 12-14):</strong> Menjelaskan tahapan penciptaan manusia dari
+                        tanah, nutfah, alaqah, mudghah, hingga menjadi khalq akhar (ciptaan lain).</p>
+                    <p><strong>Sains Modern:</strong> Embriologi mengonfirmasi tahapan perkembangan janin yang sesuai
+                        dengan
+                        deskripsi Al-Qur'an, dari fertilisasi hingga organogenesis.</p>
+                </div>
+            </div>
+
+            <div id="refleksi" class="section">
+                <h2>Refleksi Personal</h2>
+
+                <div class="reflection-form">
+                    <h3>🤔 Renungkan dan Tuliskan Refleksi Anda</h3>
+                    <p>Bagaimana pemahaman hakikat manusia dari perspektif Islam dan sains mempengaruhi cara Anda
+                        berpikir,
+                        bersikap, dan berperilaku sebagai mahasiswa dan calon intelektual muslim?</p>
+
+                    <div style="margin: 1rem 0;">
+                        <label for="reflection-input"><strong>Tuliskan refleksi Anda:</strong></label>
+                        <textarea id="reflection-input"
+                            placeholder="Contoh: Setelah mempelajari hakikat manusia, saya menyadari bahwa..."></textarea>
+                    </div>
+
+                    <button class="btn" onclick="saveReflection()">💾 Simpan Refleksi</button>
+                </div>
+
+                <div class="content-grid">
+                    <div class="card">
+                        <h3>🎓 Sebagai Mahasiswa</h3>
+                        <p>Bagaimana pemahaman ini mempengaruhi motivasi belajar, etika akademik, dan tanggung jawab
+                            sebagai
+                            pencari ilmu?</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>🤝 Sebagai Makhluk Sosial</h3>
+                        <p>Bagaimana konsep khalifah mempengaruhi cara berinteraksi dengan sesama dan lingkungan?</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>🌱 Pengembangan Diri</h3>
+                        <p>Langkah konkret apa yang akan dilakukan untuk mengembangkan potensi fitrah dalam kehidupan
+                            sehari-hari?</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>🎯 Visi Masa Depan</h3>
+                        <p>Bagaimana pemahaman hakikat manusia membentuk cita-cita sebagai intelektual muslim yang
+                            berakhlak
+                            mulia?</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="kuis" class="section">
+                <h2>Kuis Pemahaman</h2>
+
+                <div id="name-input-container" class="name-input-section">
+                    <div class="card">
+                        <h3>🎯 Selamat Datang di Kuis Pemahaman</h3>
+                        <p>Silakan masukkan nama Anda untuk memulai kuis:</p>
+                        <input type="text" id="participant-name" placeholder="Masukkan nama Anda..." class="name-input">
+                        <button class="btn" onclick="setParticipantName()">Mulai Kuis</button>
+                    </div>
+                </div>
+
+                <div id="quiz-selection" class="quiz-selection" style="display: none;">
+                    <div class="participant-info">
+                        <span>Peserta: <strong id="current-participant"></strong></span>
+                    </div>
+                    <h3>📚 Pilih Kuis yang Ingin Dikerjakan</h3>
+                    <div id="quiz-options" class="content-grid"></div>
+                </div>
+
+                <div id="quiz-content" class="quiz-content" style="display: none;">
+                    <div class="participant-info">
+                        <span>Peserta: <strong id="current-participant-quiz"></strong></span>
+                    </div>
+                    <h3 id="quiz-title"></h3>
+                    <div id="quiz-questions"></div>
+                    <div class="quiz-actions">
+                        <button class="btn" id="submit-quiz" onclick="submitQuiz()">📝 Selesaikan Kuis</button>
+                        <button class="btn" id="show-scores-btn" onclick="showSection('semua-nilai')"
+                            style="display: none;">📊 Lihat Semua Nilai</button>
+                    </div>
+                    <div id="quiz-results" class="quiz-results" style="display: none;"></div>
+                </div>
+            </div>
+            <div id="anggota" class="section">
+                <h2>Anggota Kelompok 7</h2>
+
+                <div class="integration-box">
+                    <p>Bunga Rahmadani (24346022)</p>
+                    <p>Tri Wahyuda (24346018)</p>
+                    <p>Syakir Al Fatih (24346017)</p>
+                    <p>M. Firman Ghani (24343061)</p>
+                    <p>Muhammad Hari Zain (25087181)</p>
+                </div>
+
+            <div id="semua-nilai" class="section">
+                <h2>📊 Semua Nilai Kuis</h2>
+                <div class="scores-controls">
+                    <button class="btn" onclick="sortScores('desc')">🔽 Nilai Tertinggi</button>
+                    <button class="btn" onclick="sortScores('asc')">🔼 Nilai Terendah</button>
+                    <button class="btn" onclick="sortScores('name')">📝 Urutkan Nama</button>
+                </div>
+                <div id="scores-list" class="scores-container"></div>
+                <button class="btn" onclick="showSection('kuis')">🔙 Kembali ke Kuis</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Proyek Hakikat Manusia - Integrasi Islam dan Sains</p>
+            <p>Dibuat untuk memahami keagungan penciptaan manusia dalam perspektif holistik</p>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+
+</html>

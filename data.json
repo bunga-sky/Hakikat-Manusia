@@ -1,0 +1,545 @@
+{
+    "quizzes": [
+        {
+            "id": "hakikat-manusia",
+            "title": "Hakikat Manusia dalam Islam & Sains",
+            "description": "Kuis tentang pemahaman hakikat manusia dari perspektif Islam dan sains modern",
+            "icon": "🧠",
+            "questions": [
+                {
+                    "question": "Apa yang dimaksud dengan fitrah manusia menurut QS. Ar-Rum: 30?",
+                    "options": [
+                        "Kemampuan manusia untuk belajar",
+                        "Sifat dasar manusia yang cenderung kepada kebaikan dan mengenal Tuhan",
+                        "Kecerdasan yang diberikan kepada manusia",
+                        "Kemampuan manusia untuk berbicara"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "question": "Menurut sains modern, berapa jumlah neuron yang dimiliki otak manusia?",
+                    "options": [
+                        "10 miliar neuron",
+                        "100 miliar neuron",
+                        "1 triliun neuron",
+                        "500 miliar neuron"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "question": "Apa tujuan utama penciptaan manusia menurut QS. Az-Zariyat: 56?",
+                    "options": [
+                        "Untuk menjadi penguasa di bumi",
+                        "Untuk beribadah kepada Allah",
+                        "Untuk mengembangkan ilmu pengetahuan",
+                        "Untuk memakmurkan bumi"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "question": "Bagaimana Islam dan sains modern dapat diintegrasikan dalam memahami hakikat manusia?",
+                    "options": [
+                        "Dengan memilih salah satu perspektif saja",
+                        "Sains menjelaskan 'bagaimana', Islam menjelaskan 'mengapa' dan 'untuk apa'",
+                        "Dengan mengutamakan sains daripada agama",
+                        "Dengan mengutamakan agama daripada sains"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "question": "Dalam Islam, manusia diciptakan dari apa menurut Al-Quran?",
+                    "options": [
+                        "Cahaya",
+                        "Tanah liat",
+                        "Air",
+                        "Api"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "question": "Menurut sains, kapan manusia modern (Homo sapiens) pertama kali muncul?",
+                    "options": [
+                        "50.000 tahun lalu",
+                        "100.000 tahun lalu",
+                        "200.000 tahun lalu",
+                        "500.000 tahun lalu"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "question": "Apa yang membedakan manusia dari makhluk lain menurut Islam?",
+                    "options": [
+                        "Memiliki akal dan kehendak bebas",
+                        "Memiliki tubuh yang kuat",
+                        "Dapat hidup lama",
+                        "Memiliki insting yang tajam"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "question": "Berapa persen DNA manusia yang sama dengan simpanse menurut sains?",
+                    "options": [
+                        "95%",
+                        "98.8%",
+                        "90%",
+                        "99.5%"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "question": "Konsep 'insan kamil' dalam Islam merujuk pada?",
+                    "options": [
+                        "Manusia yang sempurna fisiknya",
+                        "Manusia yang mencapai kesempurnaan spiritual dan akhlak",
+                        "Manusia yang pintar",
+                        "Manusia yang kaya"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "question": "Menurut sains, bagian otak mana yang paling berkembang pada manusia?",
+                    "options": [
+                        "Cerebellum",
+                        "Brain stem",
+                        "Prefrontal cortex",
+                        "Hippocampus"
+                    ],
+                    "correct": 2
+                }
+            ]
+        },
+        {
+            "id": "perspektif-islam",
+            "title": "Perspektif Islam tentang Manusia",
+            "description": "Kuis khusus mengenai pandangan Islam terhadap hakikat manusia",
+            "icon": "🕌",
+            "questions": [
+                {
+                    "question": "Dalam QS. Al-Isra: 85, apa yang dinyatakan tentang ruh?",
+                    "options": [
+                        "Ruh adalah bagian dari tubuh manusia",
+                        "Ruh termasuk urusan Tuhan dan pengetahuan manusia terbatas",
+                        "Ruh dapat dipahami sepenuhnya oleh akal",
+                        "Ruh tidak ada hubungannya dengan kehidupan"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "question": "Apa makna 'ashraf al-makhluqat' dalam Islam?",
+                    "options": [
+                        "Makhluk yang paling kuat",
+                        "Makhluk yang paling cantik",
+                        "Sebaik-baik ciptaan",
+                        "Makhluk yang paling besar"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "question": "Konsep khalifah dalam Islam berarti manusia berperan sebagai?",
+                    "options": [
+                        "Penguasa mutlak di bumi",
+                        "Pemimpin dan pengelola bumi sesuai petunjuk Allah",
+                        "Makhluk yang bebas melakukan apapun",
+                        "Penjaga surga"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "question": "Menurut QS. At-Tin: 4, manusia diciptakan dalam bentuk?",
+                    "options": [
+                        "Sebaik-baik bentuk",
+                        "Bentuk yang kuat",
+                        "Bentuk yang indah",
+                        "Bentuk yang sempurna"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "question": "Apa yang dimaksud dengan 'nafs' dalam Islam?",
+                    "options": [
+                        "Tubuh manusia",
+                        "Jiwa atau diri manusia",
+                        "Akal manusia",
+                        "Hati manusia"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "question": "Dalam Islam, manusia memiliki tiga tingkatan nafs. Yang tertinggi adalah?",
+                    "options": [
+                        "Nafs al-Ammarah",
+                        "Nafs al-Lawwamah",
+                        "Nafs al-Mulhimah",
+                        "Nafs al-Mutmainnah"
+                    ],
+                    "correct": 3
+                },
+                {
+                    "question": "Konsep 'amanah' dalam Islam berkaitan dengan?",
+                    "options": [
+                        "Tanggung jawab manusia di bumi",
+                        "Kekayaan manusia",
+                        "Kekuatan manusia",
+                        "Kecerdasan manusia"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "question": "Menurut hadits, setiap anak lahir dalam keadaan?",
+                    "options": [
+                        "Berdosa",
+                        "Fitrah (suci)",
+                        "Bodoh",
+                        "Lemah"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "question": "Dalam Islam, apa yang membuat manusia mulia di sisi Allah?",
+                    "options": [
+                        "Kekayaan",
+                        "Kecantikan",
+                        "Ketakwaan",
+                        "Kekuasaan"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "question": "Konsep 'tawhid' dalam hubungannya dengan hakikat manusia berarti?",
+                    "options": [
+                        "Manusia adalah tuhan",
+                        "Manusia mengesakan Allah dalam segala aspek kehidupan",
+                        "Manusia bebas berbuat apa saja",
+                        "Manusia tidak memerlukan Tuhan"
+                    ],
+                    "correct": 1
+                }
+            ]
+        },
+        {
+            "id": "perspektif-sains",
+            "title": "Perspektif Sains tentang Manusia",
+            "description": "Kuis tentang temuan sains modern mengenai penciptaan dan hakikat manusia",
+            "icon": "🔬",
+            "questions": [
+                {
+                    "question": "Berapa jumlah pasangan basa dalam DNA manusia?",
+                    "options": [
+                        "1 miliar pasangan basa",
+                        "3 miliar pasangan basa",
+                        "5 miliar pasangan basa",
+                        "10 miliar pasangan basa"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "question": "Proses pembentukan berbagai organ dari sel tunggal disebut?",
+                    "options": [
+                        "Fertilisasi",
+                        "Diferensiasi",
+                        "Mutasi",
+                        "Evolusi"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "question": "Apa yang membuat manusia unik dibanding makhluk lain menurut sains?",
+                    "options": [
+                        "Hanya kemampuan berjalan tegak",
+                        "Kesadaran diri, kemampuan abstrak, dan kreativitas tinggi",
+                        "Hanya kemampuan berbicara",
+                        "Hanya ukuran otak yang besar"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "question": "Berapa jumlah kromosom dalam sel manusia normal?",
+                    "options": [
+                        "44",
+                        "46",
+                        "48",
+                        "50"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "question": "Sel apa yang pertama kali terbentuk dalam perkembangan manusia?",
+                    "options": [
+                        "Sel saraf",
+                        "Sel otot",
+                        "Zigot",
+                        "Sel darah"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "question": "Berapa lama masa kehamilan normal manusia?",
+                    "options": [
+                        "36 minggu",
+                        "40 minggu",
+                        "44 minggu",
+                        "38 minggu"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "question": "Gen manusia diperkirakan berjumlah sekitar?",
+                    "options": [
+                        "10.000-15.000",
+                        "20.000-25.000",
+                        "50.000-60.000",
+                        "100.000-120.000"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "question": "Kapasitas memori otak manusia diperkirakan setara dengan?",
+                    "options": [
+                        "1 Terabyte",
+                        "2.5 Petabyte",
+                        "100 Gigabyte",
+                        "500 Terabyte"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "question": "Apa yang dimaksud dengan neuroplastisitas?",
+                    "options": [
+                        "Kemampuan otak untuk berubah dan beradaptasi",
+                        "Kekuatan fisik otak",
+                        "Ukuran otak yang fleksibel",
+                        "Kemampuan otak untuk rusak"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "question": "Berapa persen berat tubuh yang ditempati oleh otak manusia?",
+                    "options": [
+                        "1%",
+                        "2%",
+                        "5%",
+                        "10%"
+                    ],
+                    "correct": 1
+                }
+            ]
+        },
+        {
+            "id": "filosofi-eksistensial",
+            "title": "Filosofi dan Eksistensial Manusia",
+            "description": "Kuis tentang pandangan filosofis terhadap eksistensi dan makna kehidupan manusia",
+            "icon": "🤔",
+            "questions": [
+                {
+                    "question": "Siapa filsuf yang mengemukakan konsep 'Cogito ergo sum' (Saya berpikir, maka saya ada)?",
+                    "options": [
+                        "Aristoteles",
+                        "René Descartes",
+                        "Immanuel Kant",
+                        "Socrates"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "question": "Menurut eksistensialisme, apa yang datang lebih dulu pada manusia?",
+                    "options": [
+                        "Esensi sebelum eksistensi",
+                        "Eksistensi sebelum esensi",
+                        "Esensi dan eksistensi bersamaan",
+                        "Tidak ada yang datang lebih dulu"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "question": "Apa yang dimaksud dengan 'kebebasan otentik' menurut Jean-Paul Sartre?",
+                    "options": [
+                        "Bebas melakukan apa saja tanpa konsekuensi",
+                        "Bebas memilih dan bertanggung jawab atas pilihan",
+                        "Bebas dari segala aturan",
+                        "Bebas dari tanggung jawab"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "question": "Konsep 'Dasein' dalam filosofi Martin Heidegger merujuk pada?",
+                    "options": [
+                        "Keberadaan objek",
+                        "Keberadaan manusia yang sadar akan eksistensinya",
+                        "Keberadaan Tuhan",
+                        "Keberadaan alam"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "question": "Menurut Albert Camus, apa respons terbaik terhadap absurditas hidup?",
+                    "options": [
+                        "Bunuh diri",
+                        "Lari dari kenyataan",
+                        "Memberontak dan tetap hidup dengan kesadaran penuh",
+                        "Menyerah pada takdir"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "question": "Apa yang dimaksud dengan 'bad faith' menurut Sartre?",
+                    "options": [
+                        "Kepercayaan yang salah pada Tuhan",
+                        "Menyangkal kebebasan dan tanggung jawab diri",
+                        "Berbohong pada orang lain",
+                        "Tidak memiliki keyakinan"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "question": "Konsep 'will to power' dikemukakan oleh filsuf?",
+                    "options": [
+                        "Søren Kierkegaard",
+                        "Friedrich Nietzsche",
+                        "Arthur Schopenhauer",
+                        "Karl Marx"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "question": "Dalam filosofi, apa yang dimaksud dengan 'tabula rasa'?",
+                    "options": [
+                        "Manusia lahir dengan pengetahuan bawaan",
+                        "Manusia lahir dengan pikiran kosong seperti kertas putih",
+                        "Manusia lahir dengan dosa asal",
+                        "Manusia lahir dengan takdir yang sudah ditentukan"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "question": "Siapa yang mengemukakan teori 'Übermensch' (manusia unggul)?",
+                    "options": [
+                        "Georg Wilhelm Friedrich Hegel",
+                        "Friedrich Nietzsche",
+                        "Martin Heidegger",
+                        "Jean-Paul Sartre"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "question": "Menurut Viktor Frankl, apa yang paling penting dalam kehidupan manusia?",
+                    "options": [
+                        "Kesenangan",
+                        "Kekuasaan",
+                        "Makna hidup",
+                        "Kekayaan"
+                    ],
+                    "correct": 2
+                }
+            ]
+        },
+        {
+            "id": "psikologi-perilaku",
+            "title": "Psikologi dan Perilaku Manusia",
+            "description": "Kuis tentang aspek psikologis dan perilaku manusia dari berbagai perspektif",
+            "icon": "🧐",
+            "questions": [
+                {
+                    "question": "Siapa yang dikenal sebagai bapak psikoanalisis?",
+                    "options": [
+                        "Carl Jung",
+                        "Sigmund Freud",
+                        "Alfred Adler",
+                        "B.F. Skinner"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "question": "Menurut Abraham Maslow, kebutuhan tertinggi manusia adalah?",
+                    "options": [
+                        "Kebutuhan fisiologis",
+                        "Kebutuhan keamanan",
+                        "Aktualisasi diri",
+                        "Kebutuhan sosial"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "question": "Teori perkembangan moral Lawrence Kohlberg memiliki berapa tahap?",
+                    "options": [
+                        "4 tahap",
+                        "5 tahap",
+                        "6 tahap",
+                        "7 tahap"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "question": "Apa yang dimaksud dengan 'cognitive dissonance' dalam psikologi?",
+                    "options": [
+                        "Ketidakseimbangan antara pikiran dan perilaku",
+                        "Gangguan memori",
+                        "Ketidakmampuan berpikir logis",
+                        "Gangguan kepribadian"
+                    ],
+                    "correct": 0
+                },
+                {
+                    "question": "Siapa yang mengembangkan teori kecerdasan majemuk (multiple intelligences)?",
+                    "options": [
+                        "Daniel Goleman",
+                        "Howard Gardner",
+                        "Robert Sternberg",
+                        "Lewis Terman"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "question": "Dalam teori Freud, bagian mana dari psike yang beroperasi berdasarkan prinsip realitas?",
+                    "options": [
+                        "Id",
+                        "Ego",
+                        "Superego",
+                        "Unconscious"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "question": "Apa yang dimaksud dengan 'neurosis' dalam psikoanalisis?",
+                    "options": [
+                        "Gangguan fisik pada otak",
+                        "Gangguan psikologis akibat konflik internal",
+                        "Kehilangan memori",
+                        "Gangguan kepribadian ganda"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "question": "Teori pembelajaran sosial dikembangkan oleh?",
+                    "options": [
+                        "Ivan Pavlov",
+                        "B.F. Skinner",
+                        "Albert Bandura",
+                        "John Watson"
+                    ],
+                    "correct": 2
+                },
+                {
+                    "question": "Apa yang dimaksud dengan 'flow state' menurut Mihaly Csikszentmihalyi?",
+                    "options": [
+                        "Kondisi stres yang tinggi",
+                        "Kondisi fokus dan kebahagiaan optimal saat melakukan aktivitas",
+                        "Kondisi depresi",
+                        "Kondisi kehilangan kesadaran"
+                    ],
+                    "correct": 1
+                },
+                {
+                    "question": "Dalam psikologi positif, apa yang dimaksud dengan 'eudaimonia'?",
+                    "options": [
+                        "Kesenangan sesaat",
+                        "Kebahagiaan yang bermakna dan berkelanjutan",
+                        "Kesedihan yang mendalam",
+                        "Ketakutan yang berlebihan"
+                    ],
+                    "correct": 1
+                }
+            ]
+        }
+    ],
+    "scores": []
+}
